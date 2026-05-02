@@ -1,0 +1,16 @@
+# ninja log v7
+37	283	7994281515613713	CMakeFiles/main.dir/main.c.obj	d0e4b0a6ddf98747
+49	399	7994281515729466	CMakeFiles/tests.dir/firmware.c.obj	f7d93b13cc1c0ab2
+297	525	7994281518353166	main.exe	64017f8de90b1e6c
+32	1489	7994281515543205	_deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.obj	340327294196d268
+43	1673	7994281515669125	CMakeFiles/tests.dir/tests.cpp.obj	bde77a0211a9efdc
+55	1811	7994281515789866	_deps/googletest-build/googlemock/CMakeFiles/gmock_main.dir/src/gmock_main.cc.obj	cf8ef722d09a5aae
+26	2935	7994281515415590	_deps/googletest-build/googlemock/CMakeFiles/gmock.dir/src/gmock-all.cc.obj	38af4d408d83deac
+19	6683	7994281515415590	_deps/googletest-build/googletest/CMakeFiles/gtest.dir/src/gtest-all.cc.obj	c9591074f2b21c48
+6685	6928	7994281582097258	lib/libgtest.a	2dcec27ea8478b8d
+6937	7059	7994281584614317	lib/libgtest_main.a	7acfdd8e9515dae0
+6928	7092	7994281584512052	lib/libgmock.a	5b35e7b29991e6d5
+7092	7208	7994281586159717	lib/libgmock_main.a	ae719fb906c32461
+7059	7641	7994281591509001	tests.exe	a728dcec40741950
+7059	7641	7994281591509001	tests[1]_tests.cmake	a728dcec40741950
+7059	7641	7994281591509001	C:/Users/iarko/Desktop/Epiroc_Test/EAE_Firmware/build/tests[1]_tests.cmake	a728dcec40741950

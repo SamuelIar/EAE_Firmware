@@ -1,0 +1,83 @@
+{
+  "tests": 7,
+  "name": "AllTests",
+  "testsuites": [
+    {
+      "name": "PWM",
+      "tests": 1,
+      "testsuite": [
+        {
+          "name": "ReturnsSuccess",
+          "file": "C:\/Users\/iarko\/Desktop\/Epiroc_Test\/EAE_Firmware\/tests.cpp",
+          "line": 7
+        }
+      ]
+    },
+    {
+      "name": "Pump",
+      "tests": 1,
+      "testsuite": [
+        {
+          "name": "EnableAndDisable",
+          "file": "C:\/Users\/iarko\/Desktop\/Epiroc_Test\/EAE_Firmware\/tests.cpp",
+          "line": 12
+        }
+      ]
+    },
+    {
+      "name": "CAN",
+      "tests": 1,
+      "testsuite": [
+        {
+          "name": "SendReceive",
+          "file": "C:\/Users\/iarko\/Desktop\/Epiroc_Test\/EAE_Firmware\/tests.cpp",
+          "line": 22
+        }
+      ]
+    },
+    {
+      "name": "StateMachine",
+      "tests": 1,
+      "testsuite": [
+        {
+          "name": "Transitions",
+          "file": "C:\/Users\/iarko\/Desktop\/Epiroc_Test\/EAE_Firmware\/tests.cpp",
+          "line": 39
+        }
+      ]
+    },
+    {
+      "name": "PID",
+      "tests": 1,
+      "testsuite": [
+        {
+          "name": "BasicOutput",
+          "file": "C:\/Users\/iarko\/Desktop\/Epiroc_Test\/EAE_Firmware\/tests.cpp",
+          "line": 46
+        }
+      ]
+    },
+    {
+      "name": "PumpCommand",
+      "tests": 1,
+      "testsuite": [
+        {
+          "name": "RejectsNullOrDisabled",
+          "file": "C:\/Users\/iarko\/Desktop\/Epiroc_Test\/EAE_Firmware\/tests.cpp",
+          "line": 56
+        }
+      ]
+    },
+    {
+      "name": "Sensor",
+      "tests": 1,
+      "testsuite": [
+        {
+          "name": "BasicCall",
+          "file": "C:\/Users\/iarko\/Desktop\/Epiroc_Test\/EAE_Firmware\/tests.cpp",
+          "line": 65
+        }
+      ]
+    }
+  ]
+}

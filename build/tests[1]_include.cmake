@@ -1,0 +1,5 @@
+if(EXISTS "C:/Users/iarko/Desktop/Epiroc_Test/EAE_Firmware/build/tests[1]_tests.cmake")
+  include("C:/Users/iarko/Desktop/Epiroc_Test/EAE_Firmware/build/tests[1]_tests.cmake")
+else()
+  add_test(tests_NOT_BUILT tests_NOT_BUILT)
+endif()
